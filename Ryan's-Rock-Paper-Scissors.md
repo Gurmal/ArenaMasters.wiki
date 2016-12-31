@@ -24,14 +24,14 @@ Function Modifier(x,y)[
     if x - y == 1 then mod == 1 else mod == -1}  
   Return mod  
   ]  
-O1 = Opponent 1
-O2 = Opponent 2
-mod = mod * 20  (or whatever value you prefer)
-Each difference in skill level provides a modifier to modifier but with diminishing returns
-if 1 different modifier is 15
-if 2 different modifier is 25
-if 3 different modifier is 30 (assuming 4 levels, 0-3)
-For each Attack of O1
-  (40% + mod of the time O1 hurts O2)
-For each Attack of O2
-  (40% - mod of the time 01 is hurt by 02)
+O1 = Opponent 1  
+O2 = Opponent 2  
+mod = mod * 20  (or whatever value you prefer)  
+Each difference in skill level provides a modifier to modifier but with diminishing returns  
+if 1 different modifier is 15  
+if 2 different modifier is 25  
+if 3 different modifier is 30 (assuming 4 levels, 0-3)  
+For each Attack of O1  
+  (40% + mod of the time O1 hurts O2)  
+For each Attack of O2  
+  (40% - mod of the time 01 is hurt by 02)  

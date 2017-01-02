@@ -1,3 +1,5 @@
+The below was first proposed by Ryan on Slack.
+---
 Style 1 = Long Weapon  
 Style 2 = Weapon and Shield  
 Style 3 = Grappler  
